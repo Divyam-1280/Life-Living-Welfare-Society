@@ -5,7 +5,7 @@ import DocumentCard from "../components/DocumentCard";
 const documents = [
   {
     name: "NGO Profile",
-    link: "https://drive.google.com/file/d/1Djmjfm6aCyJLavLL1UTEpPwFCRVMw7Up/view?usp=sharing",
+    link: "https://drive.google.com/file/d/1OPAws-HLyJCgM7Y4azRq4Oc_GqpHQIRz/view?usp=drive_link",
   },
   {
     name: "CSR Letter",
