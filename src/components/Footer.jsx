@@ -1,0 +1,90 @@
+import React from "react";
+import { FaLinkedin, FaFacebook, FaInstagram } from "react-icons/fa";
+import "../index.css";
+
+const Footer = () => {
+  return (
+    <div className="w-full flex flex-col mt-16 footer">
+      {/* Main Footer Content */}
+      <div className="w-full px-6 md:px-12 py-8 md:py-10">
+        <div className="max-w-6xl mx-auto">
+          {/* Footer Grid - Compact */}
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-white text-sm">
+            {/* Column 1: Logo */}
+            <div className="flex flex-col items-center md:items-start">
+              <div className="logo size-[80px] mb-3"></div>
+              <p className="text-white/80 text-xs leading-relaxed text-center md:text-left">
+                Creating positive change since 2013
+              </p>
+            </div>
+
+            {/* Column 2: Quick Links */}
+            <div className="flex flex-col items-center md:items-start">
+              <h3 className="font-bold text-white mb-3">Quick Links</h3>
+              <div className="flex flex-col gap-2 text-white/80">
+                <a href="/mission" className="hover:text-emerald-300 transition-colors">Our Mission</a>
+                <a href="/about" className="hover:text-emerald-300 transition-colors">About Us</a>
+                <a href="/donate" className="hover:text-emerald-300 transition-colors">Donate</a>
+              </div>
+            </div>
+
+            {/* Column 3: Contact */}
+            <div className="flex flex-col items-center md:items-start">
+              <h3 className="font-bold text-white mb-3">Contact</h3>
+              <div className="flex flex-col gap-2 text-white/80 text-center md:text-left">
+                <p>424 AVC Yojana-2<br />Prayagraj, UP 211019</p>
+                <a href="tel:+919161406115" className="hover:text-emerald-300 transition-colors">
+                  +91 9161406115
+                </a>
+                <a
+                  href="mailto:lifelivingwelfaresociety@gmail.com"
+                  className="hover:text-emerald-300 transition-colors break-all"
+                >
+                  lifelivingwelfaresociety@gmail.com
+                </a>
+              </div>
+            </div>
+
+            {/* Column 4: Social */}
+            <div className="flex flex-col items-center md:items-start">
+              <h3 className="font-bold text-white mb-3">Follow Us</h3>
+              <div className="flex gap-3">
+                <a
+                  href="#"
+                  className="text-white hover:text-emerald-300 transition-colors text-xl"
+                  aria-label="LinkedIn"
+                >
+                  <FaLinkedin />
+                </a>
+                <a
+                  href="#"
+                  className="text-white hover:text-emerald-300 transition-colors text-xl"
+                  aria-label="Facebook"
+                >
+                  <FaFacebook />
+                </a>
+                <a
+                  href="#"
+                  className="text-white hover:text-emerald-300 transition-colors text-xl"
+                  aria-label="Instagram"
+                >
+                  <FaInstagram />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Divider */}
+          <div className="w-full h-px bg-white/20 my-6"></div>
+
+          {/* Copyright - Compact */}
+          <div className="text-white/70 text-xs text-center">
+            © 2024 Life Living Welfare Society. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Footer;

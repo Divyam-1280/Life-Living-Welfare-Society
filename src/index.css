@@ -1,0 +1,477 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Niramit:wght@300;400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  :root {
+    /* Vibrant Color Palette */
+    --primary-emerald: #10b981;
+    --primary-emerald-dark: #059669;
+    --primary-emerald-light: #34d399;
+    --accent-orange: #f97316;
+    --accent-orange-dark: #ea580c;
+    --accent-orange-light: #fb923c;
+    --deep-blue: #1e40af;
+    --deep-blue-dark: #1e3a8a;
+    --rich-purple: #7c3aed;
+    --rich-purple-dark: #6d28d9;
+
+    /* Neutrals */
+    --black: #0a0a0a;
+    --gray-900: #111827;
+    --gray-800: #1f2937;
+    --gray-700: #374151;
+    --gray-600: #4b5563;
+    --gray-500: #6b7280;
+    --gray-400: #9ca3af;
+    --gray-300: #d1d5db;
+    --gray-200: #e5e7eb;
+    --gray-100: #f3f4f6;
+    --gray-50: #f9fafb;
+    --white: #fafafa;
+
+    /* Premium Shadows with color tints */
+    --shadow-emerald-sm: 0 2px 8px rgba(16, 185, 129, 0.1);
+    --shadow-emerald-md: 0 4px 16px rgba(16, 185, 129, 0.15);
+    --shadow-emerald-lg: 0 8px 24px rgba(16, 185, 129, 0.2);
+    --shadow-emerald-xl: 0 12px 32px rgba(16, 185, 129, 0.25);
+
+    --shadow-orange-sm: 0 2px 8px rgba(249, 115, 22, 0.1);
+    --shadow-orange-md: 0 4px 16px rgba(249, 115, 22, 0.15);
+    --shadow-orange-lg: 0 8px 24px rgba(249, 115, 22, 0.2);
+
+    --shadow-purple-sm: 0 2px 8px rgba(124, 58, 237, 0.1);
+    --shadow-purple-md: 0 4px 16px rgba(124, 58, 237, 0.15);
+
+    --shadow-neutral-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-neutral-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+    --shadow-neutral-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+    --shadow-neutral-xl: 0 12px 40px rgba(0, 0, 0, 0.15);
+
+    /* Smooth Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-fast: all 0.15s ease;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: "Inter", "Poppins", sans-serif;
+    background: linear-gradient(135deg, #fafafa 0%, #f3f4f6 100%);
+  }
+
+  .header {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.3) 0%, rgba(5, 150, 105, 0.3) 100%),
+      url("./assets/banner_img.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+  }
+
+  .header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.1), transparent 60%);
+    pointer-events: none;
+  }
+
+  .footer {
+    background: linear-gradient(135deg, rgba(17, 24, 39, 0.75) 0%, rgba(31, 41, 55, 0.75) 100%),
+      url("./assets/footer_banner.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+  }
+
+  .footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.08), transparent 60%);
+    pointer-events: none;
+  }
+
+  .header-text {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.3);
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .navbar-light .navbar-toggler-icon {
+    background-image: var(--bs-navbar-toggler-icon-bg);
+  }
+
+  .logo {
+    background-image: url("./assets/lifeliving.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 100%;
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.4),
+      0 0 40px rgba(16, 185, 129, 0.2);
+    border: 4px solid rgba(255, 255, 255, 0.95);
+    position: relative;
+  }
+
+  .logo::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    right: -4px;
+    bottom: -4px;
+    border-radius: 100%;
+    background: linear-gradient(135deg, var(--primary-emerald), var(--accent-orange));
+    z-index: -1;
+    opacity: 0.5;
+    filter: blur(8px);
+  }
+
+  /* Premium Button Styles */
+  .button_donate {
+    padding: 12px 32px;
+    min-width: 160px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    background: linear-gradient(135deg, var(--primary-emerald) 0%, var(--primary-emerald-dark) 100%);
+    color: white;
+    transition: var(--transition-smooth);
+    font-size: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-emerald-md);
+    font-family: "Inter", sans-serif;
+  }
+
+  .button_donate::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+  }
+
+  .button_donate:hover::before {
+    width: 300px;
+    height: 300px;
+  }
+
+  .button_donate:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: var(--shadow-emerald-xl),
+      0 0 30px rgba(16, 185, 129, 0.4);
+  }
+
+  .button_donate:active {
+    transform: translateY(-1px) scale(1.02);
+  }
+
+  .donate_link {
+    text-decoration: none;
+  }
+
+  /* Premium Card Designs */
+  .Education,
+  .Healthcare,
+  .Environment,
+  .Welfare,
+  .Covid-19 {
+    transition: var(--transition-smooth);
+    box-shadow: var(--shadow-neutral-md);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(249, 250, 251, 0.9));
+    backdrop-filter: blur(10px);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .Education::before,
+  .Healthcare::before,
+  .Environment::before,
+  .Welfare::before,
+  .Covid-19::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, transparent 0%, rgba(16, 185, 129, 0.1) 100%);
+    opacity: 0;
+    transition: var(--transition-smooth);
+  }
+
+  .Education:hover::before,
+  .Healthcare:hover::before,
+  .Environment:hover::before,
+  .Welfare:hover::before,
+  .Covid-19:hover::before {
+    opacity: 1;
+  }
+
+  .Education {
+    border-left: 4px solid var(--deep-blue);
+  }
+
+  .Healthcare {
+    border-left: 4px solid var(--accent-orange);
+  }
+
+  .Environment {
+    border-left: 4px solid var(--primary-emerald);
+  }
+
+  .Welfare {
+    border-left: 4px solid var(--rich-purple);
+  }
+
+  .Education:hover,
+  .Healthcare:hover,
+  .Environment:hover,
+  .Welfare:hover,
+  .Covid-19:hover {
+    box-shadow: var(--shadow-neutral-xl),
+      0 0 40px rgba(16, 185, 129, 0.2);
+    transform: translateY(-8px) scale(1.02);
+  }
+
+  .Education:hover {
+    background-image: linear-gradient(135deg, rgba(30, 64, 175, 0.9), rgba(30, 58, 138, 0.9)),
+      url("./assets/sadak_suraksha.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: var(--shadow-neutral-xl),
+      0 0 40px rgba(30, 64, 175, 0.3);
+  }
+
+  .Healthcare:hover {
+    background-image: linear-gradient(135deg, rgba(249, 115, 22, 0.9), rgba(234, 88, 12, 0.9)),
+      url("./assets/healthcare_shivir.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: var(--shadow-neutral-xl),
+      0 0 40px rgba(249, 115, 22, 0.3);
+  }
+
+  .Environment:hover {
+    background-image: linear-gradient(135deg, rgba(16, 185, 129, 0.9), rgba(5, 150, 105, 0.9)),
+      url("./assets/environment_photo.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: var(--shadow-neutral-xl),
+      0 0 40px rgba(16, 185, 129, 0.3);
+  }
+
+  .Welfare:hover {
+    background-image: linear-gradient(135deg, rgba(124, 58, 237, 0.9), rgba(109, 40, 217, 0.9)),
+      url("./assets/welfare_prashad.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: var(--shadow-neutral-xl),
+      0 0 40px rgba(124, 58, 237, 0.3);
+  }
+
+  .Covid-19:hover {
+    background-image: linear-gradient(135deg, rgba(16, 185, 129, 0.9), rgba(5, 150, 105, 0.9)),
+      url("./assets/covid_mask.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+
+  .Education:hover .name,
+  .Healthcare:hover .name,
+  .Environment:hover .name,
+  .Welfare:hover .name,
+  .Covid-19:hover .name {
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    transform: scale(1.1);
+  }
+
+  .impact_card_link {
+    text-decoration: none;
+  }
+
+  /* Gallery Images */
+  .photo-provider img {
+    cursor: pointer;
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+    box-shadow: var(--shadow-neutral-md);
+    border: 2px solid transparent;
+  }
+
+  .photo-provider img:hover {
+    transform: scale(1.05) rotate(1deg);
+    box-shadow: var(--shadow-neutral-xl);
+    border-color: var(--primary-emerald);
+  }
+
+  /* Document Cards */
+  .document_card {
+    box-shadow: var(--shadow-neutral-md);
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+    border: 2px solid var(--gray-200);
+    background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .document_card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, var(--primary-emerald), var(--accent-orange));
+    transform: scaleY(0);
+    transition: var(--transition-smooth);
+  }
+
+  .document_card:hover::before {
+    transform: scaleY(1);
+  }
+
+  .document_card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-neutral-xl);
+    border-color: var(--primary-emerald);
+    cursor: pointer;
+  }
+
+  .document_link {
+    text-decoration: none;
+    color: var(--gray-900);
+  }
+
+  /* Mission Lists */
+  .mission-list {
+    list-style-type: none;
+    counter-reset: mission-counter;
+    padding-left: 0;
+  }
+
+  .mission-list li {
+    counter-increment: mission-counter;
+    margin-bottom: 24px;
+    line-height: 1.8;
+    padding-left: 48px;
+    position: relative;
+  }
+
+  .mission-list li::before {
+    content: counter(mission-counter);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--primary-emerald), var(--primary-emerald-dark));
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    box-shadow: var(--shadow-emerald-sm);
+  }
+
+  .thematic-areas {
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+  .thematic-areas li {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    padding-left: 32px;
+    position: relative;
+  }
+
+  .thematic-areas li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: var(--primary-emerald);
+    font-size: 20px;
+  }
+
+  .mission h3 {
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary-emerald), var(--deep-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Gradient Text Utilities */
+  .gradient-text-emerald {
+    background: linear-gradient(135deg, var(--primary-emerald), var(--primary-emerald-dark));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-text-orange {
+    background: linear-gradient(135deg, var(--accent-orange), var(--accent-orange-dark));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-text-multi {
+    background: linear-gradient(135deg, var(--primary-emerald), var(--accent-orange), var(--rich-purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Glassmorphism Effects */
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .glass-dark {
+    background: rgba(17, 24, 39, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
