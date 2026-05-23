@@ -11,8 +11,8 @@ const SponsorCard = ({ name, position, photo }) => {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-transparent to-white/20"></div>
       </div>
-      <div className="basis-[62%] flex flex-col items-center justify-center font-Poppins bg-gradient-to-br from-white via-emerald-50/30 to-blue-50/30 p-4 relative">
-        <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-emerald-500 to-blue-500"></div>
+      <div className="basis-[62%] flex flex-col items-center justify-center font-Poppins bg-white p-4 relative">
+        <div className="absolute top-0 left-0 w-full h-1 bg-emerald-600"></div>
 
         <div className="px-4 flex items-center justify-center text-center">
           <h3 className="font-bold md:text-2xl text-base text-gray-900 group-hover:text-emerald-700 transition-colors">

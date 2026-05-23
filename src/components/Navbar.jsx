@@ -22,7 +22,7 @@ function BasicExample() {
       style={{
         background: 'rgba(255, 255, 255, 0.85)',
         backdropFilter: 'blur(12px)',
-        borderBottom: '1px solid rgba(16, 185, 129, 0.2)'
+        borderBottom: '1px solid rgba(0, 0, 0, 0.08)'
       }}
     >
       <Container className="navbar-light">
@@ -40,7 +40,7 @@ function BasicExample() {
             >
               <span className="relative">
                 Our Mission
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-500 to-emerald-600 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 group-hover:w-full transition-all duration-300"></span>
               </span>
             </Nav.Link>
             <NavDropdown
@@ -89,7 +89,18 @@ function BasicExample() {
             >
               <span className="relative">
                 Documents
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-500 to-emerald-600 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 group-hover:w-full transition-all duration-300"></span>
+              </span>
+            </Nav.Link>
+            <Nav.Link
+              as={Link}
+              to="/gallery"
+              onClick={handleNavClick}
+              className="relative px-3 py-2 rounded-lg hover:bg-emerald-50 transition-all duration-300 group text-gray-700"
+            >
+              <span className="relative">
+                Gallery
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 group-hover:w-full transition-all duration-300"></span>
               </span>
             </Nav.Link>
             <Nav.Link
@@ -100,7 +111,7 @@ function BasicExample() {
             >
               <span className="relative">
                 Our Mentors
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-500 to-emerald-600 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 group-hover:w-full transition-all duration-300"></span>
               </span>
             </Nav.Link>
             <Nav.Link
@@ -111,14 +122,14 @@ function BasicExample() {
             >
               <span className="relative">
                 About
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-emerald-500 to-emerald-600 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 group-hover:w-full transition-all duration-300"></span>
               </span>
             </Nav.Link>
           </Nav>
           <Link
-            to="/Donate"
+            to="/donate"
             onClick={handleNavClick}
-            className="max-md:mt-3 px-4 py-1.5 text-sm rounded-full bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-bold hover:from-emerald-600 hover:to-emerald-700 hover:shadow-lg hover:scale-105 transition-all duration-300 text-center inline-block no-underline"
+            className="max-md:mt-3 px-2 py-1.5 text-sm rounded-full bg-emerald-600 text-white font-bold w-40 hover:bg-emerald-700 hover:shadow-lg hover:scale-105 transition-all duration-300 text-center inline-block no-underline"
           >
             ❤️ Support Us
           </Link>

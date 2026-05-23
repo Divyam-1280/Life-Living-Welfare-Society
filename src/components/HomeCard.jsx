@@ -7,25 +7,25 @@ const HomeCard = ({ name, link, icon, className }) => {
   const colorMap = {
     "Education": {
       gradient: "from-blue-500 to-blue-700",
-      shadow: "hover:shadow-[0_20px_50px_rgba(30,64,175,0.3)]",
+      shadow: "hover:shadow-[0_12px_32px_rgba(0,0,0,0.15)]",
       iconBg: "bg-blue-100",
       borderColor: "border-blue-500"
     },
     "Healthcare": {
       gradient: "from-orange-500 to-orange-700",
-      shadow: "hover:shadow-[0_20px_50px_rgba(249,115,22,0.3)]",
+      shadow: "hover:shadow-[0_12px_32px_rgba(0,0,0,0.15)]",
       iconBg: "bg-orange-100",
       borderColor: "border-orange-500"
     },
     "Environment": {
       gradient: "from-emerald-500 to-emerald-700",
-      shadow: "hover:shadow-[0_20px_50px_rgba(16,185,129,0.3)]",
+      shadow: "hover:shadow-[0_12px_32px_rgba(0,0,0,0.15)]",
       iconBg: "bg-emerald-100",
       borderColor: "border-emerald-500"
     },
     "Societal Welfare": {
       gradient: "from-purple-500 to-purple-700",
-      shadow: "hover:shadow-[0_20px_50px_rgba(124,58,237,0.3)]",
+      shadow: "hover:shadow-[0_12px_32px_rgba(0,0,0,0.15)]",
       iconBg: "bg-purple-100",
       borderColor: "border-purple-500"
     }

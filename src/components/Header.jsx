@@ -3,7 +3,7 @@ import "./../index.css";
 
 const Header = () => {
   return (
-    <div className="w-full header md:h-[140px] h-[280px] flex justify-center items-center">
+    <div className="w-full header md:h-[110px] h-[200px] flex justify-center items-center">
       <div className="md:w-[70%] w-[85%] h-full mx-auto md:flex max-md:flex max-md:flex-col gap-5 justify-center items-center">
         <div className="logo size-[140px] md:size-[100px]"></div>
         <div className="flex flex-col font-Poppins text-white justify-center items-center md:items-start text-center md:text-left">

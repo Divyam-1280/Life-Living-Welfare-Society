@@ -9,11 +9,11 @@ const DocumentCard = ({ name, link }) => {
     <Link
       to={link}
       target="_blank"
-      className="group w-[320px] h-[110px] rounded-2xl document_card flex document_link hover:text-gray-900 overflow-hidden bg-gradient-to-br from-white to-emerald-50 border-2 border-emerald-100 hover:border-emerald-400 transition-all duration-500 hover:shadow-[0_10px_30px_rgba(16,185,129,0.2)]"
+      className="group w-[320px] h-[110px] rounded-2xl document_card flex document_link hover:text-gray-900 overflow-hidden bg-gradient-to-br from-white to-emerald-50 border-2 border-emerald-100 hover:border-emerald-400 transition-all duration-500 hover:shadow-[0_8px_24px_rgba(0,0,0,0.12)]"
     >
       <div className="w-full h-full flex">
         <div className="basis-1/3 bg-gradient-to-br from-emerald-100 to-emerald-200 flex items-center justify-center p-3 relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-emerald-400/20 to-blue-400/20 group-hover:scale-150 transition-transform duration-700"></div>
+          <div className="absolute inset-0 bg-gradient-to-br from-gray-400/10 to-gray-500/10 group-hover:scale-150 transition-transform duration-700"></div>
           <img
             src={LifeLiving}
             alt="Society Logo"

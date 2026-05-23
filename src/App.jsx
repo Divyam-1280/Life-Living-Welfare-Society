@@ -17,6 +17,7 @@ import Welfare from "./Activities/Welfare/Welfare";
 
 import Mission from "./Mission/Mission";
 import Documents from "./Documents/Documents";
+import NotFound from "./components/NotFound";
 
 AOS.init();
 
@@ -39,7 +40,8 @@ const App = () => {
           <Route path="/activities/environment" element={<Environment />} />
           <Route path="/activities/healthcare" element={<Healthcare />} />
           <Route path="/activities/welfare" element={<Welfare />} />
-          <Route path="*" element={<Gallery />} />
+          <Route path="/gallery" element={<Gallery />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
 
         <Footer />

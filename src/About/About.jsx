@@ -5,9 +5,9 @@ const About = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-white">
       {/* Hero Section */}
-      <div className="w-full bg-gradient-to-br from-emerald-500 via-emerald-600 to-blue-600 py-16 md:py-20 relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-orange-400/20 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl"></div>
+      <div className="w-full bg-slate-800 py-12 md:py-16 relative overflow-hidden">
+        
+        
 
         <div className="relative z-10 max-w-4xl mx-auto px-8 text-center text-white">
           <h1 className="text-4xl md:text-6xl font-black mb-6 drop-shadow-2xl">
@@ -21,11 +21,11 @@ const About = () => {
 
       {/* Founder Section */}
       <div className="max-w-6xl mx-auto px-8 -mt-12 relative z-20">
-        <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12 mb-12 border-2 border-gray-100 relative overflow-hidden">
+        <div className="bg-white rounded-3xl shadow-2xl p-6 md:p-8 mb-8 border-2 border-gray-100 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-emerald-100/50 to-transparent rounded-full blur-3xl"></div>
 
           <div className="relative z-10">
-            <h2 className="text-3xl md:text-4xl font-black text-center mb-8 bg-gradient-to-r from-emerald-600 to-blue-600 bg-clip-text text-transparent">
+            <h2 className="text-3xl md:text-4xl font-black text-center mb-5 text-emerald-800">
               Meet Our Founder
             </h2>
 
@@ -33,7 +33,7 @@ const About = () => {
               {/* Founder Image */}
               <div className="md:w-1/3 mb-8 md:mb-0">
                 <div className="relative group">
-                  <div className="absolute -inset-1 bg-gradient-to-r from-emerald-500 to-blue-500 rounded-2xl blur opacity-50 group-hover:opacity-75 transition duration-500"></div>
+                  <div className="absolute -inset-1 bg-emerald-600 rounded-2xl opacity-20 group-hover:opacity-30 transition duration-500"></div>
                   <img
                     src={founderImage}
                     alt="Mr. Jitendra Kumar Singh - Founder"
@@ -65,9 +65,9 @@ const About = () => {
         </div>
 
         {/* Vision & Mission Cards */}
-        <div className="grid md:grid-cols-2 gap-8 mb-12">
+        <div className="grid md:grid-cols-2 gap-6 mb-8">
           {/* Vision Card */}
-          <div className="bg-gradient-to-br from-emerald-50 to-white rounded-3xl p-8 shadow-xl border-2 border-emerald-100 relative overflow-hidden group hover:shadow-2xl transition-all duration-300">
+          <div className="bg-gradient-to-br from-emerald-50 to-white rounded-3xl p-6 shadow-xl border-2 border-emerald-100 relative overflow-hidden group hover:shadow-2xl transition-all duration-300">
             <div className="absolute top-0 right-0 w-32 h-32 bg-emerald-200/30 rounded-full blur-2xl"></div>
             <div className="relative z-10">
               <div className="text-5xl mb-4">🌟</div>
@@ -79,7 +79,7 @@ const About = () => {
           </div>
 
           {/* Mission Card */}
-          <div className="bg-gradient-to-br from-blue-50 to-white rounded-3xl p-8 shadow-xl border-2 border-blue-100 relative overflow-hidden group hover:shadow-2xl transition-all duration-300">
+          <div className="bg-gradient-to-br from-blue-50 to-white rounded-3xl p-6 shadow-xl border-2 border-blue-100 relative overflow-hidden group hover:shadow-2xl transition-all duration-300">
             <div className="absolute top-0 right-0 w-32 h-32 bg-blue-200/30 rounded-full blur-2xl"></div>
             <div className="relative z-10">
               <div className="text-5xl mb-4">🎯</div>
@@ -92,8 +92,8 @@ const About = () => {
         </div>
 
         {/* Impact Statement */}
-        <div className="bg-gradient-to-r from-emerald-500 to-blue-600 rounded-3xl p-8 md:p-12 text-center text-white shadow-2xl mb-12">
-          <h3 className="text-2xl md:text-4xl font-black mb-6">
+        <div className="bg-slate-800 rounded-3xl p-6 md:p-8 text-center text-white shadow-2xl mb-12">
+          <h3 className="text-2xl md:text-4xl font-black mb-4">
             Our Commitment to Change
           </h3>
           <p className="text-lg md:text-xl font-medium leading-relaxed max-w-4xl mx-auto">
