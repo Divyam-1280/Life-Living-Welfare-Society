@@ -124,18 +124,23 @@ const Welfare = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-8 md:py-10 bg-gradient-to-r from-purple-600 to-purple-800">
-        <div className="max-w-4xl mx-auto px-6 text-center" data-aos="fade-up">
-          <h2 className="font-Poppins text-2xl md:text-3xl font-bold text-white mb-4">
+      <section className="w-full bg-gradient-to-r from-slate-800 to-slate-900 py-10 md:py-12 relative overflow-hidden">
+        {/* Decorative elements */}
+        <div className="absolute top-0 left-0 w-80 h-80 bg-slate-600/20 rounded-full blur-3xl -ml-20 -mt-20"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-slate-700/30 rounded-full blur-3xl -mr-20 -mb-20"></div>
+
+        <div className="relative z-10 max-w-4xl mx-auto text-center px-6" data-aos="fade-up">
+          <span className="text-5xl block mb-4"></span>
+          <h2 className="text-3xl md:text-5xl font-bold text-white font-Poppins mb-4">
             Support Our Welfare Programs
           </h2>
-          <p className="text-purple-100 text-lg mb-5 font-Inter">
+          <p className="text-emerald-50 text-base md:text-lg font-Niramit leading-relaxed max-w-3xl mx-auto mb-4">
             Help us strengthen communities, preserve culture, and empower citizens across
             Prayagraj and beyond.
           </p>
           <a
             href="/donate"
-            className="inline-block bg-white text-purple-700 font-semibold px-8 py-3 rounded-full text-lg hover:bg-purple-50 transition-colors duration-300 shadow-lg"
+            className="inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold py-3.5 px-10 rounded-full text-lg shadow-xl transition-all duration-300 hover:scale-105 hover:shadow-2xl"
           >
             Donate Now
           </a>
