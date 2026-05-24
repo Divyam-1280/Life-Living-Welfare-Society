@@ -12,6 +12,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Education from "./Activities/Education/Education";
 import Environment from "./Activities/Environment/Environment";
+import WaterConservation from "./Activities/WaterConservation/WaterConservation";
 import Healthcare from "./Activities/Healthcare/Healthcare";
 import Welfare from "./Activities/Welfare/Welfare";
 
@@ -25,7 +26,7 @@ const App = () => {
   return (
     <BrowserRouter>
       <div>
-        <Header />
+
         <Navbar />
 
         <Routes>
@@ -38,6 +39,7 @@ const App = () => {
           <Route path="/donate" element={<Donate />} />
           <Route path="/activities/education" element={<Education />} />
           <Route path="/activities/environment" element={<Environment />} />
+          <Route path="/activities/water-conservation" element={<WaterConservation />} />
           <Route path="/activities/healthcare" element={<Healthcare />} />
           <Route path="/activities/welfare" element={<Welfare />} />
           <Route path="/gallery" element={<Gallery />} />

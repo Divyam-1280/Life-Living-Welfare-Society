@@ -26,9 +26,16 @@ const programs = [
       "In addition to our COVID-19 response, we organized free healthcare camps to provide essential medical services to those in need. Although this was a one-time initiative due to available funds, these camps offered a range of healthcare services, including general health check-ups, diagnostic tests, and consultations with doctors and healthcare professionals. Our healthcare camps were designed to reach people who may not have easy access to medical facilities, ensuring they received the care they needed at a critical time. This initiative was instrumental in addressing health issues early on and providing guidance on maintaining good health practices.",
     bg: "bg-white",
   },
+  {
+    emoji: "",
+    title: "Yoga Day Initiatives",
+    description:
+      "Promoting holistic health and mental well-being, Life Living Welfare Society actively organizes Yoga Day initiatives. These sessions are aimed at educating the community on the numerous physical and mental benefits of practicing yoga daily. By bringing people together for guided yoga sessions and awareness campaigns, we strive to build a healthier, more active, and stress-free community.",
+    bg: "bg-emerald-50",
+  },
 ];
 
-const photos = [Healthcare3, Healthcare4, Healthcare5, Healthcare6, Healthcare1, Healthcare2];
+const photos = [Healthcare3, Healthcare4, Healthcare5, Healthcare6, Healthcare1, Healthcare2, "/Yoga day/yoga 1.jpg", "/Yoga day/yoga 2.jpg"];
 
 const Healthcare = () => {
   return (

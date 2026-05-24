@@ -17,7 +17,7 @@ const Footer = () => {
             </p>
           </div>
           <a
-            href="mailto:lifelivingwelfaresociety@gmail.com"
+            href="mailto:secretary@lifelivingwelfaresociety.org"
             className="inline-block bg-white text-emerald-700 font-semibold px-6 py-2.5 rounded-full text-sm hover:bg-emerald-50 transition-colors duration-300 shadow-md whitespace-nowrap"
           >
             Contact Us
@@ -57,10 +57,10 @@ const Footer = () => {
                   +91 9161406115
                 </a>
                 <a
-                  href="mailto:lifelivingwelfaresociety@gmail.com"
+                  href="mailto:secretary@lifelivingwelfaresociety.org"
                   className="hover:text-emerald-300 transition-colors break-all"
                 >
-                  lifelivingwelfaresociety@gmail.com
+                  secretary@lifelivingwelfaresociety.org
                 </a>
               </div>
             </div>

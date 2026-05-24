@@ -52,14 +52,22 @@ const photos = [
   { src: welfare4, category: 'Welfare', alt: 'Women empowerment skill training' },
   { src: welfare5, category: 'Welfare', alt: 'Senior citizen support programme' },
   { src: welfare6, category: 'Welfare', alt: 'Disaster relief and rehabilitation work' },
+  { src: '/Yoga day/yoga 1.jpg', category: 'Healthcare', alt: 'International Yoga Day awareness session' },
+  { src: '/Yoga day/yoga 2.jpg', category: 'Healthcare', alt: 'Community yoga class for wellness' },
+  { src: '/water conservation/water 1.jpg', category: 'Water Conservation', alt: 'Water conservation awareness rally' },
+  { src: '/water conservation/water 2.jpg', category: 'Water Conservation', alt: 'Rainwater harvesting demonstration' },
+  { src: '/water conservation/water 3.jpg', category: 'Water Conservation', alt: 'Community lake cleanup' },
+  { src: '/water conservation/water 4.jpg', category: 'Water Conservation', alt: 'Water saving educational workshop' },
+  { src: '/water conservation/water 5.jpg', category: 'Water Conservation', alt: 'Distribution of water saving devices' },
 ];
 
-const categories = ['All', 'Education', 'Healthcare', 'Environment', 'Welfare'];
+const categories = ['All', 'Education', 'Healthcare', 'Environment', 'Water Conservation', 'Welfare'];
 
 const categoryColors = {
   Education: 'bg-blue-100 text-blue-700',
   Healthcare: 'bg-rose-100 text-rose-700',
   Environment: 'bg-green-100 text-green-700',
+  'Water Conservation': 'bg-cyan-100 text-cyan-700',
   Welfare: 'bg-purple-100 text-purple-700',
 };
 

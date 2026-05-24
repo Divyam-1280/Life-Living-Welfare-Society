@@ -195,6 +195,7 @@ html {
   .Education,
   .Healthcare,
   .Environment,
+  .Water-Conservation,
   .Welfare,
   .Covid-19 {
     transition: var(--transition-smooth);
@@ -208,6 +209,7 @@ html {
   .Education::before,
   .Healthcare::before,
   .Environment::before,
+  .Water-Conservation::before,
   .Welfare::before,
   .Covid-19::before {
     content: "";
@@ -224,6 +226,7 @@ html {
   .Education:hover::before,
   .Healthcare:hover::before,
   .Environment:hover::before,
+  .Water-Conservation:hover::before,
   .Welfare:hover::before,
   .Covid-19:hover::before {
     opacity: 1;
@@ -241,6 +244,10 @@ html {
     border-left: 4px solid var(--primary-emerald);
   }
 
+  .Water-Conservation {
+    border-left: 4px solid var(--deep-blue-dark);
+  }
+
   .Welfare {
     border-left: 4px solid var(--rich-purple);
   }
@@ -248,6 +255,7 @@ html {
   .Education:hover,
   .Healthcare:hover,
   .Environment:hover,
+  .Water-Conservation:hover,
   .Welfare:hover,
   .Covid-19:hover {
     box-shadow: var(--shadow-neutral-xl);
@@ -281,6 +289,15 @@ html {
     box-shadow: var(--shadow-neutral-xl);
   }
 
+  .Water-Conservation:hover {
+    background-image: linear-gradient(135deg, rgba(30, 64, 175, 0.9), rgba(30, 58, 138, 0.9)),
+      url("./assets/banner_img.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-shadow: var(--shadow-neutral-xl);
+  }
+
   .Welfare:hover {
     background-image: linear-gradient(135deg, rgba(124, 58, 237, 0.9), rgba(109, 40, 217, 0.9)),
       url("./assets/welfare_prashad.jpeg");
@@ -301,6 +318,7 @@ html {
   .Education:hover .name,
   .Healthcare:hover .name,
   .Environment:hover .name,
+  .Water-Conservation:hover .name,
   .Welfare:hover .name,
   .Covid-19:hover .name {
     color: #ffffff;
@@ -648,5 +666,58 @@ html {
     background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
     border-radius: 50%;
     transform: translate(-20%, 20%);
+  }
+  
+  /* Custom Carousel Styles */
+  .custom-carousel .carousel-indicators {
+    margin-bottom: 24px;
+    z-index: 20;
+  }
+  
+  .custom-carousel .carousel-indicators button {
+    width: 40px;
+    height: 4px;
+    margin: 0 5px;
+    border-radius: 0;
+    background-color: #ffffff;
+    opacity: 0.5;
+    border: none;
+    transition: all 0.3s ease;
+  }
+  
+  .custom-carousel .carousel-indicators button.active {
+    background-color: #e32726; /* Theme Red */
+    opacity: 1;
+    width: 40px;
+  }
+  
+  .custom-carousel .carousel-control-prev,
+  .custom-carousel .carousel-control-next {
+    width: 6%;
+    opacity: 0.7;
+    z-index: 20;
+  }
+  
+  .custom-carousel .carousel-control-prev:hover,
+  .custom-carousel .carousel-control-next:hover {
+    opacity: 1;
+  }
+  
+  .custom-carousel .carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z' stroke='%23fff' stroke-width='1.5'/%3e%3c/svg%3e");
+    width: 4rem;
+    height: 4rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+  }
+  
+  .custom-carousel .carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23fff'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z' stroke='%23fff' stroke-width='1.5'/%3e%3c/svg%3e");
+    width: 4rem;
+    height: 4rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
   }
 }

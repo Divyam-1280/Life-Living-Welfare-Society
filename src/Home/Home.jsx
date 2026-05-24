@@ -6,6 +6,7 @@ import "./../index.css";
 import Education from "./../assets/book.svg";
 import Healthcare from "./../assets/healthcare.svg";
 import Environment from "./../assets/planting.svg";
+import Water from "./../assets/water.svg";
 import Welfare from "./../assets/charity.svg";
 
 import education_photo from "./../assets/education.jpeg";
@@ -30,6 +31,11 @@ const impacts = [
     name: "Environment",
     link: "/activities/environment",
     icon: Environment,
+  },
+  {
+    name: "Water Conservation",
+    link: "/activities/water-conservation",
+    icon: Water,
   },
   {
     name: "Societal Welfare",
