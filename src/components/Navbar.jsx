@@ -4,7 +4,7 @@ import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { IoHomeSharp } from "react-icons/io5";
-import { FaSearch } from "react-icons/fa";
+import { FaSearch, FaBars } from "react-icons/fa";
 import "../index.css";
 import { Link } from "react-router-dom";
 import { NavDropdown } from "react-bootstrap";
@@ -21,6 +21,7 @@ function BasicExample() {
   return (
     <Navbar
       expand="lg"
+      variant="light"
       className="sticky top-0 z-50 bg-white shadow-sm py-2 md:py-3"
     >
       <Container className="max-w-[1440px] px-4 md:px-8">
@@ -33,7 +34,9 @@ function BasicExample() {
           </div>
         </Navbar.Brand>
 
-        <Navbar.Toggle aria-controls="basic-navbar-nav" className="border-0 focus:ring-0" />
+        <Navbar.Toggle aria-controls="basic-navbar-nav" className="border-0 focus:ring-0 text-black">
+          <FaBars size={26} color="#000000" />
+        </Navbar.Toggle>
         
         <Navbar.Collapse ref={navbarCollapse} id="basic-navbar-nav" className="justify-content-end">
           <Nav className="align-items-center gap-2 md:gap-4 font-semibold mt-3 mt-lg-0">
